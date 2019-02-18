@@ -1,1 +1,1 @@
-Welcome to the intranet wiki!
+Welcome to the InPanel wiki!
